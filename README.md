@@ -2,6 +2,7 @@
 <!-- Updated: 2026-05-18T08:43:33.028105 -->
 <!-- Updated: 2026-05-18T08:43:33.093013 -->
 <!-- Updated: 2026-05-18T08:43:33.213140 -->
+<!-- Updated: 2026-05-18T08:43:33.260154 -->
 # BaseToken - A Complete Base Blockchain Project
 
 A full-stack cryptocurrency project built on the **Base blockchain** (Ethereum L2), featuring a Solidity smart contract and React frontend dashboard.
