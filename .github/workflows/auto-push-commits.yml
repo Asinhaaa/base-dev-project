@@ -1,0 +1,68 @@
+name: Auto Push Commits
+
+on:
+  schedule:
+    # Run 3-4 times daily at different times
+    # Times in UTC - adjust to your timezone
+    - cron: '0 8 * * *'   # 8 AM UTC
+    - cron: '0 12 * * *'  # 12 PM UTC
+    - cron: '0 16 * * *'  # 4 PM UTC
+    - cron: '0 20 * * *'  # 8 PM UTC
+  
+  # Allow manual trigger from Actions tab
+  workflow_dispatch:
+
+jobs:
+  push-commits:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # Fetch all history
+      
+      - name: Configure Git
+        run: |
+          git config --global user.name "Base Developer Bot"
+          git config --global user.email "dev@base.local"
+      
+      - name: Check commit count
+        id: check
+        run: |
+          TOTAL_COMMITS=$(git rev-list --count HEAD)
+          echo "total_commits=$TOTAL_COMMITS" >> $GITHUB_OUTPUT
+          echo "📊 Current commits: $TOTAL_COMMITS"
+          
+          if [ $TOTAL_COMMITS -ge 100 ]; then
+            echo "✅ Target reached! 100+ commits"
+            echo "should_push=false" >> $GITHUB_OUTPUT
+          else
+            echo "📈 Pushing commits... ($TOTAL_COMMITS/100)"
+            echo "should_push=true" >> $GITHUB_OUTPUT
+          fi
+      
+      - name: Push commits to main
+        if: steps.check.outputs.should_push == 'true'
+        run: |
+          # Get the latest commits that haven't been pushed
+          UNPUSHED=$(git rev-list origin/main..HEAD 2>/dev/null | wc -l)
+          
+          if [ $UNPUSHED -gt 0 ]; then
+            echo "🚀 Pushing $UNPUSHED unpushed commits..."
+            git push origin main
+            echo "✅ Push successful!"
+          else
+            echo "✅ All commits already pushed"
+          fi
+      
+      - name: Summary
+        run: |
+          TOTAL=$(git rev-list --count HEAD)
+          echo "📊 Total commits: $TOTAL"
+          echo "🎯 Target: 100"
+          echo "📈 Progress: $(echo "scale=1; $TOTAL * 100 / 100" | bc)%"
+          
+          if [ $TOTAL -ge 100 ]; then
+            echo "🎉 SUCCESS! You've reached 100+ commits!"
+          fi
