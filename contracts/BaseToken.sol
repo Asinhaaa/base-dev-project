@@ -16,6 +16,7 @@
 // Updated: 2026-05-18T08:43:33.535100
 // Updated: 2026-05-18T08:43:33.576233
 // Updated: 2026-05-18T08:43:33.585438
+// Updated: 2026-05-18T08:43:33.594153
 pragma solidity ^0.8.24;
 
 import "@openzeppelin/contracts/token/ERC20/ERC20.sol";
