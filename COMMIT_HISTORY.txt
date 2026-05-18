@@ -1,0 +1,101 @@
+[33mfae9485[m docs: add GitHub push instructions and role claiming guide
+[33m1c31057[m refactor: improve governance implementation
+[33m046fc03[m docs: add staking guide
+[33mcc8b1e7[m test: add reward distribution tests
+[33m0049c8d[m feat: add reward distribution
+[33m59eb2fd[m refactor: optimize voting logic
+[33m4f52ffc[m test: add staking tests
+[33mf098664[m feat: add staking mechanism
+[33m39000a6[m docs: add governance documentation
+[33mf8c92e0[m test: add governance tests
+[33md301e5b[m feat: implement governance features
+[33m87701ff[m test: add voting system tests
+[33m8b0e18c[m feat: add token holder voting system
+[33m85db28f[m feat: create example scripts
+[33m7c27ca0[m refactor: improve component structure
+[33m0ef49f8[m test: add feature integration tests
+[33md04a001[m docs: add quick start guide
+[33mdde8fbf[m feat: add gas estimation display
+[33m5ab3ec8[m docs: add troubleshooting guide
+[33m5bb158d[m test: verify event emissions
+[33m1de38cf[m feat: add loading states
+[33m218a711[m docs: add frontend setup guide
+[33m243ab29[m test: add deployment verification
+[33m72d119b[m test: add burning functionality tests
+[33mf100de1[m test: add edge case tests for max supply
+[33m14a67d0[m feat: add error handling UI
+[33mfb2f8c2[m docs: add contribution guidelines
+[33m0a07199[m test: add component rendering tests
+[33m3a257be[m feat: add remaining mintable calculation
+[33m6550cc5[m feat: add advanced token features
+[33me691397[m style: enhance visual consistency
+[33m45db78b[m refactor: improve error messages
+[33m18c841d[m test: add batch operation tests
+[33m4717b5b[m test: add analytics tests
+[33m5625d81[m refactor: simplify contract logic
+[33m27ed0d7[m feat: implement token burning mechanism
+[33mbcd3cbe[m refactor: improve code readability
+[33m8c68efd[m style: refine UI animations
+[33m13fc38a[m style: polish UI components
+[33m6fe1bcd[m feat: add network configuration
+[33m5f40530[m feat: add batch operations
+[33m7ef1672[m feat: add minting functionality with access control
+[33m0a3ed25[m feat: add wallet connection component
+[33mb5c8a65[m feat: create deployment script
+[33m85a28d5[m test: add performance benchmarks
+[33m44a48fa[m refactor: improve contract efficiency
+[33m9a3c325[m feat: implement token amount input
+[33mf468aa7[m docs: add contract function documentation
+[33ma618e29[m docs: add architecture overview
+[33m8c831cb[m feat: add environment configuration
+[33mdccd734[m style: enhance button interactions
+[33m7680498[m test: add supply limit tests
+[33m78b01ae[m feat: implement transaction form
+[33ma8d291e[m feat: add final polish and refinements
+[33m8d2d03b[m test: add async operation tests
+[33md930d83[m feat: add transaction status tracking
+[33m5d5a10b[m refactor: optimize render performance
+[33mcbb84e5[m test: add admin tests
+[33mf0d982f[m feat: add event logging for all operations
+[33mb223dda[m test: verify token metadata
+[33mfe09e77[m feat: implement contract verification script
+[33mc463c82[m test: add example script tests
+[33md93435b[m feat: add advanced analytics
+[33mbec308b[m feat: add supply tracking utilities
+[33m59d543a[m refactor: final code review
+[33med7f985[m test: add configuration tests
+[33m18862f0[m feat: add token metadata (name, symbol, decimals)
+[33m3e6bb2b[m test: add contract interaction tests
+[33m979f421[m docs: update README with contract details
+[33m27fc14a[m refactor: optimize gas usage in transfer
+[33mb5329f7[m style: add responsive design
+[33m1f8b1ec[m feat: implement contract state queries
+[33m168656c[m style: improve dark mode support
+[33mdb2f346[m docs: add component documentation
+[33m451315c[m refactor: improve access control implementation
+[33m3edc4cb[m docs: add deployment instructions
+[33md36ef9c[m style: add animation effects
+[33m158970f[m feat: add wallet network detection
+[33m8f3e98b[m test: add testnet deployment tests
+[33m1ccb945[m test: add state query tests
+[33mdbb402d[m test: add error handling tests
+[33m1c9e2dc[m docs: add monitoring guide
+[33m61ac1c7[m feat: add admin dashboard
+[33mb56aacd[m docs: add best practices guide
+[33m72491a3[m test: verify network configurations
+[33mb7ec4de[m feat: add token balance display
+[33m32de734[m docs: add comprehensive README
+[33m196ec25[m docs: add optimization notes
+[33m6a2fd68[m feat: add token holder rewards system
+[33m4d14aa5[m docs: add security notes
+[33m5885d38[m test: verify ABI generation
+[33m3f00bd9[m style: implement dashboard layout
+[33m55352ab[m style: finalize design system
+[33m18ea5b6[m docs: add architecture documentation
+[33m44baaa8[m perf: optimize transaction processing
+[33m4cf42bf[m docs: add admin guide
+[33mabda15f[m feat: implement owner-only burn functionality
+[33ma44e7bc[m feat: add transaction history view
+[33m04541a8[m docs: add setup guide and commit scheduler
+[33madb7ad6[m Initial commit: BaseToken smart contract scaffold
+[33m3ce4095[m Initial project bootstrap
